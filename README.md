@@ -74,6 +74,8 @@ set PYTHONPATH=src
 python -P -m unittest discover -s tests
 ```
 
+O aplicativo móvel está disponível em https://github.com/laissarosa/Doencas-do-Cafe
+
 ## Pastas
 
 ```text
